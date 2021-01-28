@@ -1,0 +1,14 @@
+* 2D advection problem
+** [ ] integrator
+** [ ] Mass and Rigidity computation
+** [ ] flux computation
+** [ ] RK method 
+
+
+* parallelism
+** [ ] scotch.jl
+** [ ] partition computation
+** [ ] assemble Distributed K and M matrices
+** [ ] flux computation
+** [ ] RK method 
+
