@@ -1,5 +1,5 @@
 * 2D advection problem
-** [ ] integrator
+** [X] integrator
 ** [ ] Mass and Rigidity computation
 ** [ ] flux computation
 ** [ ] RK method 
