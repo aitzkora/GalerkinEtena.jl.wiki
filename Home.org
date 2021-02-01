@@ -1,14 +1,22 @@
-* 2D advection problem
-** [X] integrator
-** [ ] Mass and Rigidity computation
-** [ ] flux computation
-** [ ] RK method 
+* DONE 1D advection
+  - [X] integrator
+  - [X] Mass and Rigidity computation
+  - [X] flux computation
+  - [X] RK method 
 
+* TODO 2D advection problem [25%]
+  - [X] integrator
+  - [ ] Mass and Rigidity computation
+  - [ ] flux computation
+  - [ ] RK method 
 
-* parallelism
-** [ ] scotch.jl
-** [ ] partition computation
-** [ ] assemble Distributed K and M matrices
-** [ ] flux computation
-** [ ] RK method 
+* TODO Input / Output  [%]
+  - [ ] VTK 
+
+* TODO distributed parallelism [0%]
+  - [ ] scotch.jl
+  - [ ] partition computation
+  - [ ] assemble Distributed K and M matrices
+  - [ ] flux computation
+  - [ ] RK method 
 
